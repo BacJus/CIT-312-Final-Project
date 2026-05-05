@@ -1,0 +1,10 @@
+$purdue-gold: #CFB991;
+$purdue-black: #000000;
+
+.btn-custom {
+    background-color: $purdue-black;
+    color: $purdue-gold;
+    &:hover {
+        background-color: darken($purdue-black, 10%);
+    }
+}
